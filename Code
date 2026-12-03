@@ -1,0 +1,129 @@
+index.html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вселенная 25 — эксперимент Джона Кэлхуна</title>
+  <style>
+    :root {
+      --bg: #0f0f0f;
+      --card: #1a1a1a;
+      --text: #e0e0e0;
+      --accent: #c0392b;
+      --muted: #888;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2rem 1.2rem;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 3rem;
+      border-bottom: 1px solid #333;
+      padding-bottom: 2rem;
+    }
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 0.5rem;
+      letter-spacing: -0.5px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.1rem;
+    }
+    article {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 1.8rem;
+      margin-bottom: 2rem;
+    }
+    h2 {
+      font-size: 1.4rem;
+      margin-bottom: 1rem;
+      color: var(--accent);
+    }
+    p { margin-bottom: 1rem; }
+    ul { margin: 1rem 0 1rem 1.5rem; }
+    li { margin-bottom: 0.4rem; }
+    .phase {
+      border-left: 3px solid var(--accent);
+      padding-left: 1rem;
+      margin: 1.2rem 0;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid #333;
+    }
+    a { color: #e74c3c; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Вселенная 25</h1>
+    <p class="subtitle">Эксперимент Джона Б. Кэлхуна<br>Мышиный рай, который закончился вымиранием</p>
+  </header>
+
+  <article>
+    <h2>Что это было</h2>
+    <p>В июле 1968 года американский этолог Джон Б. Кэлхун (John B. Calhoun) начал свой самый известный эксперимент — «Universe 25». Он создал для мышей идеальные условия: неограниченная еда и вода, отсутствие хищников и болезней, комфортная температура и 256 гнездовых ящиков.</p>
+    <p>В загон размером примерно 2,7 × 2,7 м посадили 4 пары здоровых мышей. По расчётам места хватало на 3840 особей, еды — ещё больше.</p>
+  </article>
+
+  <article>
+    <h2>Фазы эксперимента</h2>
+    
+    <div class="phase">
+      <strong>Фаза A</strong> (первые ~100 дней)<br>
+      Адаптация. Первые детёныши появились примерно на 104-й день.
+    </div>
+    
+    <div class="phase">
+      <strong>Фаза B</strong> — взрывной рост<br>
+      Популяция удваивалась каждые 55 дней. Мыши активно размножались и занимали лучшие места.
+    </div>
+    
+    <div class="phase">
+      <strong>Фаза C</strong> — стагнация<br>
+      Рост замедлился. Начались социальные патологии: агрессия, отказ от воспитания потомства, появление «красавчиков» (beautiful ones) — мышей, которые только ели, пили и ухаживали за собой, полностью избегая социальных взаимодействий.
+    </div>
+    
+    <div class="phase">
+      <strong>Фаза D</strong> — вымирание<br>
+      Популяция достигла пика около 2200 особей (далеко не до теоретического максимума), после чего начала стремительно падать. К июню 1972 года осталось 122 мыши, все они уже вышли из репродуктивного возраста. К 1973 году колония полностью вымерла.
+    </div>
+  </article>
+
+  <article>
+    <h2>Ключевые наблюдения Кэлхуна</h2>
+    <ul>
+      <li>«Поведенческая воронка» (behavioral sink) — концентрация патологического поведения.</li>
+      <li>«Первая смерть» — смерть духа (потеря сложных социальных ролей) раньше физической смерти.</li>
+      <li>Самки переставали заботиться о детёнышах, часто убивали их.</li>
+      <li>Самцы становились пассивными или крайне агрессивными.</li>
+      <li>Появилась большая группа особей, полностью отказавшихся от размножения и социальной жизни.</li>
+    </ul>
+  </article>
+
+  <article>
+    <h2>Почему это важно</h2>
+    <p>Кэлхун прямо говорил: «Я буду писать о мышах, но мои мысли — о человеке». Эксперимент стал мощной метафорой того, что может произойти с обществом при избытке ресурсов и высокой плотности населения, когда исчезают осмысленные социальные роли и цели.</p>
+    <p>Результаты были опубликованы в 1973 году в статье <em>«Death Squared: The Explosive Growth and Demise of a Mouse Population»</em>.</p>
+  </article>
+
+  <footer>
+    Создано для GitHub Pages<br>
+    Тема: эксперимент «Вселенная 25»
+  </footer>
+</body>
+</html>
